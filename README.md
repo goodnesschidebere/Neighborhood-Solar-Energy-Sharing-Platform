@@ -1,0 +1,1 @@
+# Neighborhood-Solar-Energy-Sharing-Platform
